@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This repo is now archived. Redback Technologies no longer offer suitable support of their products, so I have switched to a Sigenergy system. I assume this integration will continue to work as Redback don't appear to be changing anything but I will no longer support this code.
+
 # Redback Technologies integration for Home Assistant
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
